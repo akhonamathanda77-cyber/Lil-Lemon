@@ -1,0 +1,42 @@
+:root {
+    --brand-green: #50665f;
+}
+
+body { font-family: sans-serif; margin: 0; }
+
+/* Bold Brand Headers */
+.bold-title {
+    color: var(--brand-green);
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+/* Header & Nav */
+.logo-area { text-align: center; padding: 20px; }
+.main-logo { height: 70px; }
+nav { background-color: var(--brand-green); padding: 15px; }
+nav ul { display: flex; justify-content: center; gap: 25px; list-style: none; margin: 0; }
+nav ul li { color: rgb(5, 80, 23); font-weight: bold; cursor: pointer; }
+
+/* THE FLEXBOX LAYOUT */
+.reservation-container {
+    display: flex; /* Aligns form, list, and map horizontally */
+    justify-content: space-around;
+    gap: 30px;
+    padding: 40px;
+    align-items: flex-start;
+}
+
+/* Dark Green Bold Button */
+.reserve-btn {
+    background-color: var(--brand-green);
+    color: rgb(17, 83, 37);
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    padding: 12px;
+    cursor: pointer; /* Clickable hand icon */
+}
+
+.map-container iframe { border-radius: 8px; border: 1px solid #d4e2dc; }

@@ -1,0 +1,45 @@
+<header>
+    <div class="logo-area">
+        <img src="logo.png" alt="Little Lemon Logo" class="main-logo">
+    </div>
+    <nav>
+        <ul>
+            <li>Home</li><li>About</li><li>Menu</li><li>Book</li><li>Reservations</li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="reservation-container">
+        <div class="booking-form">
+            <h1 class="bold-title">Make a reservation</h1>
+            <form id="form">
+                <p><label for="first_name">Name:</label>
+                   <input type="text" id="first_name" placeholder="Your Name" required></p>
+                <p><label for="reservation_date">Reservation date:</label>
+                   <input type="date" id="reservation_date" required></p>
+                <p><label for="reservation_slot">Reservation time:</label>
+                   <select id="reservation_slot">
+                       <option value="0" disabled selected>Select time</option>
+                       <option value="10">10 AM</option>
+                       <option value="12">12 PM</option>
+                       <option value="17">5 PM</option>
+                       <option value="19">7 PM</option>
+                   </select></p>
+                <button type="button" id="button" class="reserve-btn">Reserve</button>
+            </form>
+        </div>
+
+        <div class="booking-list">
+            <h2 class="bold-title">Bookings For <span id="today"></span></h2>
+            <div id="bookings"></div>
+        </div>
+
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2975.36151703628!2d-87.5924553!3d41.7886079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2912ce6f7027%3A0xc0983c509489198d!2sHyde%20Park!5e0!3m2!1sen!2sus!4v1671000000000!5m2!1sen!2sus" 
+                width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </section>
+</main>
